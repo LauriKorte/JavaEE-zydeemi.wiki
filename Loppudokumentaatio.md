@@ -18,7 +18,7 @@ ZIP-paketti löytyy **[täältä](http://student.labranet.jamk.fi/~H8805/php/hty
 ## 2. Tehtävän kuvaus
 Kurssilla oli tarkoituksena tehdä harjoitustyö PHP-ohjelmointiin liittyen. Päädyimme tekemään reseptikirjan, jonne käyttäjä voi tallentaa omia reseptejä, sekä muokata, poistaa ja arvioida niitä haluamallaan tavalla. Kirjautumaton käyttäjä voi ainoastaan selata reseptejä; kirjauduttuaan käyttäjä voi tehdä mm. edellä mainittuja asioita.
 
-**Katso myös [Projektin suunnitelma](about-the-project)**
+**Katso myös [Projektin suunnitelma](projektista)**
 
 ## 3. Käytännön toteutus
 Sivusto toimii suorittamalla joukon sisäisiä sisällön pyyntökutsuja. Näitä pyyntökutsuja käytetään myös sisällön tarjoamiseen käyttäjälle.
