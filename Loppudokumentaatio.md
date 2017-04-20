@@ -1,7 +1,4 @@
-Tämä on loppuraportti liittyen Palvelinohjelmointi IIM50300-kurssin harjoitustyöhön.
-***
-ZIP-paketti löytyy **[täältä](http://student.labranet.jamk.fi/~H8805/php/htyo/FMB-master.zip)**
-***
+Tämä loppudokumentaatio on kirjoitettu JavaEE IIO13100 kurssille tehtyyn projektiin liittyen keväällä 2017.
 
 ## 1. Tietoa harjoitustyöstä
 * **Harjoitustyön nimi**
@@ -13,10 +10,10 @@ ZIP-paketti löytyy **[täältä](http://student.labranet.jamk.fi/~H8805/php/hty
 * **Työn luovutus**
   * torstaina 27.4.2017 Jyväskylässä
 
-**Harjoitustyö on toteutettu Palvelinohjelmoinnin kurssille keväällä 2016.**
+**Harjoitustyö on toteutettu JavaEE kurssille keväällä 2017.**
     
 ## 2. Tehtävän kuvaus
-Kurssilla oli tarkoituksena tehdä harjoitustyö PHP-ohjelmointiin liittyen. Päädyimme tekemään reseptikirjan, jonne käyttäjä voi tallentaa omia reseptejä, sekä muokata, poistaa ja arvioida niitä haluamallaan tavalla. Kirjautumaton käyttäjä voi ainoastaan selata reseptejä; kirjauduttuaan käyttäjä voi tehdä mm. edellä mainittuja asioita.
+Kurssilla oli tarkoituksena tehdä harjoitustyö JavaEE-ohjelmoinnin kurssille
 
 **Katso myös [Projektin suunnitelma](projektista)**
 
