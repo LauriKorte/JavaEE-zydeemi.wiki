@@ -11,7 +11,7 @@ ZIP-paketti löytyy **[täältä](http://student.labranet.jamk.fi/~H8805/php/hty
   * Antti Mäkelä
   * Miro Nousiainen
 * **Työn luovutus**
-  * perjantaina 22.4.2016 Jyväskylässä
+  * torstaina 27.4.2017 Jyväskylässä
 
 **Harjoitustyö on toteutettu Palvelinohjelmoinnin kurssille keväällä 2016.**
     
