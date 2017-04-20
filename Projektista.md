@@ -51,7 +51,7 @@ Viimeisessä kuvassa on eistetty ohjelman UseCase-diagrammi, josta voidaan nähd
 ***
 
 ## 3 Työnjako, vastuut ja tunnit
-
+Työnjako jakautui tasaisesti tekijöiden kesken. Tietokanta oli toteutettu jo keväällä 2016, joten siihen ei tarvinnut käyttää aikaa tämän projektin aikana. 
 
 Vastuualueet jakautuivat seuraavasti: 
 
