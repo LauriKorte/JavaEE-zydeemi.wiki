@@ -51,7 +51,9 @@ Viimeisessä kuvassa on eistetty ohjelman UseCase-diagrammi, josta voidaan nähd
 ***
 
 ## 3 Työnjako, vastuut ja tunnit
-Työnjako jakautui tasaisesti tekijöiden kesken. Tietokanta oli toteutettu jo keväällä 2016, joten siihen ei tarvinnut käyttää aikaa tämän projektin aikana. 
+Tietokanta oli toteutettu jo keväällä 2016, joten siihen ei tarvinnut käyttää aikaa tämän projektin aikana. Sen sijaan JavaEE:n opettelu vei oman aikansa projektin alusta. Projekti itsessään ei ollut vaikea toteuttaa, reseptikirja oli suhteellisen yksinkertainen tietokantaa hyödyntävä ohjelma. 
+
+Työnjako oli suuntaa-antava, eli voidaan sanoa ettei sellaista juuri ollutkaan. Jokainen ryhmäläinen teki jotain sellaista, mistä voisi olla jotain hyötyä ohjelman toteuttamiseksi. Näin projekti saatiin parsittua kasaan yhtenäiseksi ja toimivaksi kokonaisuudeksi.
 
 Vastuualueet jakautuivat seuraavasti: 
 
