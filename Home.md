@@ -7,7 +7,7 @@ Tässä projektissa tehdään Reseptikirja, jota voidaan käyttää selaimesta j
 ***[Loppudokumentaatio](loppudokumentaatio) on projektin lopussa tuotettu dokumentaatio JavaEE IIO13100 kurssille.***
 
 | Dokumentaatio |
-|:----:|
+|:----|
 | [Project plan](about-the-project) |
 | [Final documentation](final-documentation) |
 
