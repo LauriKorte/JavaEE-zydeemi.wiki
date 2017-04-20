@@ -2,7 +2,7 @@
 ## 1 Harjoitustyön kuvaus
 Tarkoituksena oli tehdä eräänlainen reseptikirja, jonne käyttäjä voisi tallentaa omia reseptejä, muokata ja poistaa niitä sekä antaa arvosteluita niistä. Tällä hetkellä reseptikirja on käytettävissä vain yhdellä käyttäjällä, koska rekisteröitymistä ei ole otettu käyttöön.
 
-Reseptikirja käyttää Tietokannat-kurssilla tehtyä tietokantaa, joka sisältää valmiiksi jo useita mahdollisia raaka-aineita, joita käyttäjä voi käyttää resepteissään. Uusien ainesosien lisäämistä ei ole toteutettu; käyttäjä voi tässä vaiheessa lisätä tarvittavia raaka-aineita reseptin kuvaukseen.
+Reseptikirja käyttää Tietokannat-kurssilla (keväällä 2016) tehtyä tietokantaa, joka sisältää valmiiksi jo useita mahdollisia raaka-aineita, joita käyttäjä voi käyttää resepteissään. Uusien ainesosien lisäämistä ei ole toteutettu; käyttäjä voi tässä vaiheessa lisätä tarvittavia raaka-aineita reseptin kuvaukseen.
 
 ***Seuraavien kohtien kuvia kannattaa rohkeasti 'zoomata',jotta niistä voisi jotain jopa nähdä.***
 
@@ -51,9 +51,7 @@ Viimeisessä kuvassa on eistetty ohjelman UseCase-diagrammi, josta voidaan nähd
 ***
 
 ## 3 Työnjako, vastuut ja tunnit
-Ohjelman työstö alkoi tietokannan rakentamisella Tietokannat-kurssilla. Tämän jälkeen siirryimme miettimään harjoitustyön aihetta Palvelinohjelmoinnin- ja Ohjelmistosuunnittelun kursseille. Päädyimme rakentamaan reseptikirjan, jonka myös toteutimme.
 
-Työnjako oli suuntaa-antava, oikeastaan sellaista ei varsinaisesti edes ollut. Jokainen ryhmäläinen teki jotain sellaista, mistä voisi olla jotain hyötyä ohjelman toteuttamiseksi. Ohjelma saatiin koottua osista yhdeksi kokonaisuudeksi.
 
 Vastuualueet jakautuivat seuraavasti: 
 
