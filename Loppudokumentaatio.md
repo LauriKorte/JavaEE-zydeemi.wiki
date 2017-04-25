@@ -18,21 +18,11 @@ Kurssilla oli tarkoituksena tehdä harjoitustyö JavaEE-ohjelmoinnin kurssille
 **Katso myös [Projektin suunnitelma](projektista)**
 
 ## 3. Käytännön toteutus
-Sivusto toimii suorittamalla joukon sisäisiä sisällön pyyntökutsuja. Näitä pyyntökutsuja käytetään myös sisällön tarjoamiseen käyttäjälle.
-Nämä toteutetaan **SiteMaster** luokan *get()* metodilla. Pyyntökutsun vastaus määritellään *addGetMatch()* functiolla, mikä ottaa sisään pyyntökutsua vastaavan
-regexin ja pyyntökutsun hoitavan delegaattifunktion. Tämä regex voi sisältää capture grouppeja parametrien määrittämiseksi esim.
-regex `%^/getreviewlist/([0-9]+):([0-9]+)$%` vastaa pyyntöä /getreviewlist/12:14. 
+Verkkosovelluksessa käytetään JPA:a olioiden tietojen tallentamiseen. Tätä JPA layeria käytetään sekä JAX-RS restiapista ja verkkosovelluksen etusivun kautta. Käyttämällä JPA:a voidaan mallintaa monimutkaisen reseptirelaatiotietokannan sisältö käyttäjän nähtäville. Erityisesti hyödyllisiä olivat JPA:n relaatioannotaatiot, kuten *OneToMany*.
 
-Tätä järjestelmää käytetään URL osoitteen korvaamisessa ja uudelleen ohjauksessa. *.htaccess* tiedostossa on määritetty *mod_rewrite* lisäosan käyttö niin,
-että saadaan käyttäjän pyytämä osoite aina ohjattua *index.php*:lle. Tämä pyydetty URL syötetään **SiteMaster** luokan *get()* metodille, joka palauttaa pyydetyn
-sisällön.
+Restapia käytetään eksklusiivisesti jsonina, missä hyödynnetään Javan omia serialisaatio- ja deserialisaatioluokkia. Näiden kanssa oli valitettavasti pieniä teknisiä ongelmia Java 8 yhteensopivuuden vuoksi ja kaikkia ominaisuuksia ei saatu toimimaan halutuilla tavoilla. Entiteettien viittausten sisäinen esitystapa on Javan normaalit viittaukset. Tämän vuoksi json de- ja serialisointi vaiheissa piti manuaalisesti muuttaa viittaukset numeerisiksi avainarvoiksi.
 
-Suurin osa sisällöstä mikä sivulla on toimitetaan **Content** ja **Style** luokilla. **Content** luokka on tarkoitettu lähinnä muun **Content** luokkien kanssa kanssakäymiseen.
-**Style** luokat sisältävät tulostettavan HTML:n minkä **Content** näyttää. Näistä on erikoistuneet luokat **Site** ja **SiteStyle**, jotka tulostavat HTML sivun tyylimääritykset,
-otsikot sun muut.
-
-**DBMaster** luokkaa käytetään kaikkeen operaatioihin, mitkä tarvitsevat tietokantayhteyden. Esimerkiksi kaikkien reseptien haku, yksittäisen reseptin täydellinen
-haku. Myös päivitykset ja poistot hoidetaan sen kautta.
+Käyttäjälle sivut toimitettiin JSP:tä käyttäen. 
 
 ## 4. Ajan käyttö
 Aikaa harjoitustyön tekoon käytettiin seuraavanlaisesti:
@@ -40,10 +30,10 @@ Aikaa harjoitustyön tekoon käytettiin seuraavanlaisesti:
   * Lauri : ~32h 
   * Miro : ~27h
 
-Työtä tehtiin www-palvelinohjelmoinnin, ohjelmistosuunnittelun, tietokantojen tunneilla sekä omalla ajalla.
+Työ toteutettiin suurimmaksi osaksi omalla ajalla.
 
 ### 4.1 Itsearvio
-Työn teko onnistui ryhmässä hyvin. Alkuun pääseminen tuotti aluksi ongelmia; emme pitkään tienneet edes harjoitustyön aihetta. Lopulta päätimme tehdä jotain ohjelmaa tekemäämme tietokantaan. Näin syntyi reseptikirja.
+Työn teko onnistui ryhmässä hyvin. Päätimme ajan lyhyyden vuoksi käyttää jo valmista tietokantaa ja toteutimme siihen pienen sovelluksen.
 
 Reseptikirja onnistui hyvin ajan puitteissa, vaikka se vielä esitysvaiheessa oli hieman kesken. Ohjelma saatiin kuitenkin nopeasti 'valmiiksi'. Joitain lisäominaisuuksia voidaan tulla vielä lisäämään, mutta ohjelma toimii moitteettomasti.
 
