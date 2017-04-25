@@ -26,26 +26,14 @@ Tässä kohdassa on kuvattu ohjelmaa sanoin sekä kuvin. Kaikki ohjelman suunnit
 
 Ohjelmaa alettiin kehittää tietokannan perusteella; halusimme käyttää tekemäämme tietokantaa jossain ohjelmassa jollain tavoin hyödyllisesti, joten päädyimme reseptikirjaan.
 
-Kirjautumaton käyttäjä voi selata ohjelmaan lisättyjä reseptejä sekä näistä tehtyjä arvosteluita, mutta ainoastaan kirjautunut käyttäjä voi lisätä, muokata ja poistaa reseptejä sekä antaa resepteistä arvosteluita.
+Ohjelmaan kirjautumista ei ole toteutettu ohjelman tässä versiossa, mutta sen lisääminen ei tarvitse suuria arkkitehtuurisia muutoksia.
 
 Seuraavassa mockup-kuvassa näytetään ohjelman suunniteltua ulkomuotoa, joka tosin muuttui melkoisesti itse toteutuksen aikana.
 
 ![Mockup](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/recipemock.PNG)
 ***
-Ohjelmasta on jouduttu tekemään seuraavanlainen 'suppea' käsitemalli, jossa on kuvattu ohjelman tärkeimpiä ominaisuuksia ja toiminnallisuuksia. Käsitemalliin ei olisi ollut mahdollista lisätä kaikkea toiminnallisuutta, sillä sitä on tullut työn edetessä paljon enemmän; kaikki toiminnallisuus ei olisi voinut mahtua tähän käsitemalliin.
 
-![Suppea käsitemalli](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/class_ohmelo.PNG)
-***
-Ohjelmasta tuotettiin myös luokkamalli, jossa on kuvattu ohjelman eri osien ominaisuuksia ja yhteyksiä toisiinsa.
-
-![Luokkamalli](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/luokkamalli_ohmelo.PNG)
-***
-Seuraavaksi ohjelmasta näytetään sekvenssidiagrammi, josta pitäisi selvitä ohjelman toiminta eri osien välillä. Tähänkin suunnitelmaan on tullut joitain muutoksia, mutta toiminta pääosin on pysynyt samana.
-
-![Seqvenssi](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/sequessi.png)
-***
-
-Viimeisessä kuvassa on eistetty ohjelman UseCase-diagrammi, josta voidaan nähdä yksinkertaistettu ohjelman toiminnallisuus.
+Seuraavassa kuvassa on esitetty ohjelman UseCase-diagrammi, josta voidaan nähdä yksinkertaistettu ohjelman toiminnallisuus.
 
 ![](https://github.com/LauriKorte/FMB/blob/master/assets/stuff/php-usecase.PNG)
 ***
