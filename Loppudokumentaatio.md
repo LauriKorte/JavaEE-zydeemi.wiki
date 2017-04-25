@@ -34,10 +34,6 @@ otsikot sun muut.
 **DBMaster** luokkaa käytetään kaikkeen operaatioihin, mitkä tarvitsevat tietokantayhteyden. Esimerkiksi kaikkien reseptien haku, yksittäisen reseptin täydellinen
 haku. Myös päivitykset ja poistot hoidetaan sen kautta.
 
-**Authentication** luokka hoitaa kirjautumisen. Kyseiseltä luokalta voidaan kysyä, onko käyttäjä kirjautunut sisään.
-
-Ohjelma on ajettu HTML-validaattorin läpi ja se täyttää HTML5:n vaatimukset.
-
 ## 4. Ajan käyttö
 Aikaa harjoitustyön tekoon käytettiin seuraavanlaisesti:
   * Antti : ~35h 
