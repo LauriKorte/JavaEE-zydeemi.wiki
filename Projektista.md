@@ -26,7 +26,7 @@ Tässä kohdassa on kuvattu ohjelmaa sanoin sekä kuvin. Kaikki ohjelman suunnit
 
 Ohjelmaa alettiin kehittää tietokannan perusteella; halusimme käyttää tekemäämme tietokantaa jossain ohjelmassa jollain tavoin hyödyllisesti, joten päädyimme reseptikirjaan.
 
-Ohjelmaan kirjautumista ei ole toteutettu ohjelman tässä versiossa, mutta sen lisääminen ei tarvitse suuria arkkitehtuurisia muutoksia.
+Ohjelmaan kirjautuminen on toteutettu kovakoodatulla käyttäjällä. Tämä siksi, ettei aivan kuka tahansa pääsisi sotkemaan tietokantaa tai ohjelmaa. Myöhemmin olisi helppoa liittä oikea kirjautuminen oikean tietokannan kautta.
 
 Seuraavassa mockup-kuvassa näytetään ohjelman suunniteltua ulkomuotoa, joka tosin muuttui melkoisesti itse toteutuksen aikana.
 
