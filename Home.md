@@ -8,8 +8,8 @@ Tässä projektissa tehdään Reseptikirja, jota voidaan käyttää selaimesta j
 
 | Dokumentaatio |
 |:----|
-| [Project plan](about-the-project) |
-| [Final documentation](final-documentation) |
+| [Projekti suunnitelma](projektista) |
+| [Loppudokumentaatio](loppudokumentaatio) |
 
 ***
 
