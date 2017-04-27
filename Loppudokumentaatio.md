@@ -35,7 +35,7 @@ Työ toteutettiin suurimmaksi osaksi omalla ajalla.
 ### 4.1 Itsearvio
 Työn teko onnistui ryhmässä hyvin. Päätimme ajan lyhyyden vuoksi käyttää jo valmista tietokantaa ja toteutimme siihen pienen sovelluksen.
 
-Reseptikirja onnistui hyvin ajan puitteissa, vaikka se vielä esitysvaiheessa oli hieman kesken. Ohjelma saatiin kuitenkin nopeasti 'valmiiksi'. Joitain lisäominaisuuksia voidaan tulla vielä lisäämään, mutta ohjelma toimii moitteettomasti.
+Reseptikirja onnistui hyvin ajan puitteissa, vaikka se vielä esitysvaiheessa oli hieman kesken. Ohjelma saatiin kuitenkin nopeasti 'valmiiksi'. Joitain lisäominaisuuksia voidaan tulla vielä lisäämään, mutta ohjelma toimii muutoin moitteettomasti.
 
 Työ kokonaisuutena 5/5, mutta yksilölliset arviot seuraavat:
   * Antti : 4
