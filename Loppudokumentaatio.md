@@ -38,9 +38,9 @@ Työn teko onnistui ryhmässä hyvin. Päätimme ajan lyhyyden vuoksi käyttää
 Reseptikirja onnistui hyvin ajan puitteissa, vaikka se vielä esitysvaiheessa oli hieman kesken. Ohjelma saatiin kuitenkin nopeasti 'valmiiksi'. Joitain lisäominaisuuksia voidaan tulla vielä lisäämään, mutta ohjelma toimii moitteettomasti.
 
 Työ kokonaisuutena 5/5, mutta yksilölliset arviot seuraavat:
-  * Antti : 2
-  * Lauri : 2
-  * Miro : 2
+  * Antti : 4
+  * Lauri : 4
+  * Miro : 4
 
 ## 5. Lähdekoodit
 Lähdekoodit ovat tarkasteltavissa Githubin *code* osuudessa kokonaisuudessaan.
