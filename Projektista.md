@@ -26,7 +26,7 @@ Tässä kohdassa on kuvattu ohjelmaa sanoin sekä kuvin. Kaikki ohjelman suunnit
 
 Ohjelmaa alettiin kehittää tietokannan perusteella; halusimme käyttää tekemäämme tietokantaa jossain ohjelmassa jollain tavoin hyödyllisesti, joten päädyimme reseptikirjaan.
 
-Ohjelmaan kirjautuminen on toteutettu kovakoodatulla käyttäjällä. Tämä siksi, ettei aivan kuka tahansa pääsisi sotkemaan tietokantaa tai ohjelmaa. Myöhemmin olisi helppoa liittä oikea kirjautuminen oikean tietokannan kautta.
+Ohjelmaan kirjautuminen on toteutettu kovakoodatulla käyttäjällä. Tämä siksi, ettei aivan kuka tahansa pääsisi sotkemaan tietokantaa tai ohjelmaa. Myöhemmin olisi helppoa liittää oikea kirjautuminen oikean tietokannan kautta.
 
 Seuraavassa mockup-kuvassa näytetään ohjelman suunniteltua ulkomuotoa, joka tosin muuttui melkoisesti itse toteutuksen aikana.
 
@@ -48,7 +48,7 @@ Vastuualueet jakautuivat seuraavasti:
 * Miro
   * Ohjelman UI integraatio
 * Lauri
-  * Database (MySQL & SQL)
+  * Database (MySQL)
 * Antti
   * Database ja sen välinen yhteys ohjelmaan
 
