@@ -13,4 +13,4 @@ Tässä projektissa tehdään Reseptikirja, jota voidaan käyttää selaimesta j
 
 ***
 
-**Tekijät:** *Lauri Korte, Antti Mäkelä & Miro Nousiainen*
+**Tekijät:** *Lauri Korte (H8805), Antti Mäkelä (H9115) & Miro Nousiainen (H9547)*
